@@ -13,6 +13,3 @@ See run_pipeline.sh
 ## Results
 - Preprocessed fMRI data generated
 - QC reports created
-
-## Sample Outputs
-(attach screenshots here)
